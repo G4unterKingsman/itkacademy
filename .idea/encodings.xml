@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/maven/GeometryApp/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/maven/GeometryLibrary/GeometryUtils/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/maven/GeometryLibrary/ThreeDimensionalShapes/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/maven/GeometryLibrary/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/stringbuilder/MyStringBuilder/src/main/java" charset="UTF-8" />
+    <file url="PROJECT" charset="UTF-8" />
+  </component>
+</project>
